@@ -1,0 +1,19 @@
+{
+  "name": "research",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "start": "node --trace-warnings downloader.ts",
+    "test": "node --trace-warnings new.ts",
+    "validate": "node --trace-warnings validation.ts"
+  },
+  "dependencies": {
+    "@types/node": "^25.2.2",
+    "axios": "^1.13.5",
+    "dotenv": "^17.2.4",
+    "exceljs": "^4.4.0",
+    "puppeteer": "^24.37.2"
+  }
+}
