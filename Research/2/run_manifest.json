@@ -1,0 +1,24 @@
+{
+  "run_utc": "2026-02-04T07:26:11.381051Z",
+  "python": "3.12.12",
+  "params": {
+    "TOP_K_SILA_TERMS": 25,
+    "SILA_NGRAM_RANGE": [
+      1,
+      3
+    ],
+    "REP_NGRAM_RANGE": [
+      1,
+      3
+    ],
+    "MIN_SENT_LEN": 40,
+    "MIN_ID_HITS": 2,
+    "MARGIN": 1,
+    "USE_TEXT_CACHE": true
+  },
+  "outputs": {
+    "similarity_csv": "/content/drive/MyDrive/Research/2/pancasila_similarity_results_repro_tfidfdoc_bpemb.csv",
+    "sila_top_terms_csv": "/content/drive/MyDrive/Research/2/pancasila_sila_top_terms.csv",
+    "errors_csv": "/content/drive/MyDrive/Research/2/errors.csv"
+  }
+}
